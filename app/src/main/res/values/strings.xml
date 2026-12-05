@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OmniVault</string>
+    <string name="tagline">One quiet place for your AI work.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_workspace">Workspace</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_connectors">Connectors</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_models">Model keys</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_send">Send</string>
+    <string name="action_sign_in">Continue</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_command_palette">Command palette</string>
+    <string name="action_notifications">Notifications</string>
+    <string name="error_network_unavailable">Network request failed. Check your connection and try again.</string>
+    <string name="error_model_not_configured">No model is connected yet. Add an API key in Model keys to start replies.</string>
+</resources>
