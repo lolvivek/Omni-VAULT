@@ -21,3 +21,8 @@ OmniVault is a native Android application written in Kotlin and Jetpack Compose 
 ```bash
 gradle :app:assembleDebug
 ```
+
+## GitHub APK Releases
+
+Pushing to `main` or `master` triggers `.github/workflows/build-apk.yml`, which compiles `OmniVault-debug.apk` and attaches it both to the workflow artifacts and the `latest` GitHub Release for direct installation on Android 8.0+ (API 26+) devices.
+
