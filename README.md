@@ -24,5 +24,6 @@ gradle :app:assembleDebug
 
 ## GitHub APK Releases
 
-Pushing to `main` or `master` triggers `.github/workflows/build-apk.yml`, which compiles `OmniVault-debug.apk` and attaches it both to the workflow artifacts and the `latest` GitHub Release for direct installation on Android 8.0+ (API 26+) devices.
+Every push triggers `.github/workflows/build-apk.yml`, which compiles `OmniVault-v<versionName>-debug.apk` (currently `v0.4.0`), uploads it to the workflow **Actions** artifacts, and publishes a versioned **GitHub Release** (`v0.4.0`) for direct download and installation on Android 8.0+ (API 26+) devices.
+
 
